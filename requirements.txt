@@ -1,0 +1,5 @@
+pyttsx3
+SpeechRecognition
+pyaudio
+google-genai
+python-dotenv
